@@ -4,7 +4,7 @@
 const PATH_ATAP = "./data/atap_bangunan.geojson";
 const PATH_DUSUN = "./data/Batas_Dusun_Hargowilis.geojson";
 const PATH_KALURAHAN = "./data/Batas_Kalurahan_Hargowilis.geojson";
-const PATH_XYZ = "./data/tiles/{z}/{x}/{y}.png"; // folder 13..20 langsung sejajar dengan index.html
+const PATH_XYZ = "./tiles/{z}/{x}/{y}.png"; // folder 13..20 langsung sejajar dengan index.html
 // Nama wilayah mengikuti GeoJSON terbaru (13 dusun + Waduk Sermo + Suaka Margasatwa).
 // Warna khusus Suaka Margasatwa: hijau. Waduk Sermo: biru.
 const ZONE_COLORS = Object.freeze({
