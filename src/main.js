@@ -1502,7 +1502,9 @@ function renderMetrics() {
     : "—";
   $("metricDusunHint").textContent = "13 dusun + 2 kawasan";
   $("summaryNote").textContent =
-    (name ? "Informasi tambahan " + name + "." : "Ringkasan seluruh wilayah.") +
+    (name
+      ? "Informasi tambahan " + name + "."
+      : "Informasi tambahan seluruh wilayah.") +
     (hasAdvancedFilter()
       ? " Angka mengikuti filter klasifikasi dan luas aktif."
       : "");
