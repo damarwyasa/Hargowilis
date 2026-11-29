@@ -1495,14 +1495,14 @@ function renderMetrics() {
     ? fmtAreaValue(zoneArea(activeZone))
     : "—";
   $("metricAreaWilayahHint").textContent = activeZone
-    ? `m² · ${fmtAreaValue(zoneArea(activeZone) / 10000)} ha · berdasarkan batas wilayah`
+    ? `m² · ${fmtAreaValue(zoneArea(activeZone) / 10000)} ha`
     : "m²";
   $("metricDusun").textContent = loadedAtap
     ? fmtNumber(allDusunNames().length)
     : "—";
   $("metricDusunHint").textContent = "13 dusun + 2 kawasan";
   $("summaryNote").textContent =
-    (name ? "Ringkasan untuk " + name + "." : "Ringkasan seluruh wilayah.") +
+    (name ? "Informasi tambahan " + name + "." : "Ringkasan seluruh wilayah.") +
     (hasAdvancedFilter()
       ? " Angka mengikuti filter klasifikasi dan luas aktif."
       : "");
